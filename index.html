@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GrainLab: Free Sieve Analysis Excel Sheet (IS 2720, IS 1498, ASTM)</title>
-<meta name="description" content="Free Excel sheet for sieve analysis and grain-size distribution. Enter retained masses and get the curve, D10, D30, D60, Cu, Cc and the IS 1498 soil classification on a printable report. Works with IS and ASTM sieves.">
+<title>GrainLab: Free Sieve and Hydrometer Analysis Excel Sheet (IS 1498, USCS, AASHTO)</title>
+<meta name="description" content="Free Excel sheet for sieve and hydrometer analysis. Enter retained masses and get the grain-size curve, D10, D30, D60, Cu, Cc, Folk and Ward statistics and the soil group in IS 1498, USCS (ASTM D2487) and AASHTO M 145 on a printable report. Works with IS and ASTM sieves.">
 <meta name="keywords" content="sieve analysis excel sheet, grain size distribution calculator, particle size distribution excel, IS 2720 part 4 sieve analysis, IS 1498 soil classification, coefficient of uniformity calculator, Cu Cc calculator, hydrometer analysis excel, GRADISTAT alternative, fine aggregate zone IS 383">
 <link rel="canonical" href="https://twmglobals.github.io/grainlab/">
 <meta property="og:url" content="https://twmglobals.github.io/grainlab/">
 <meta property="og:title" content="GrainLab: free sieve analysis and soil classification in Excel">
-<meta property="og:description" content="Grain-size curve, D10/D30/D60, Cu, Cc and IS 1498 classification from your sieve data, with every formula traced to its standard.">
+<meta property="og:description" content="Grain-size curve, D10/D30/D60, Cu, Cc and soil classification to IS 1498, USCS and AASHTO from your sieve and hydrometer data, with every formula traced to its standard.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://twmglobals.github.io/grainlab/grainlab-report.png">
 <script type="application/ld+json">
@@ -19,12 +19,12 @@
   "name": "GrainLab",
   "applicationCategory": "Engineering software",
   "operatingSystem": "Microsoft Excel 2016 or later, LibreOffice Calc",
-  "softwareVersion": "1.0.3",
+  "softwareVersion": "3.0.0",
   "identifier": "https://doi.org/10.5281/zenodo.24372027",
-  "sameAs": "https://zenodo.org/records/24372028",
+  "sameAs": "https://zenodo.org/records/24918125",
   "author": {"@type": "Person", "name": "Afzal Khan", "identifier": "https://orcid.org/0000-0001-8844-122X"},
   "url": "https://twmglobals.github.io/grainlab/",
-  "offers": [{"@type": "Offer", "name": "GrainLab Free", "price": "0", "priceCurrency": "INR", "url": "https://twmglobal.myinstamojo.com/product/grainlab-free"}],
+  "offers": [{"@type": "Offer", "name": "GrainLab", "price": "0", "priceCurrency": "USD", "url": "https://doi.org/10.5281/zenodo.24372027"}],
   "description": "Grain-size distribution, statistics and soil classification package for the analysis of soils and unconsolidated sediments."
 }
 </script>
@@ -34,13 +34,13 @@
   "@type": "FAQPage",
   "mainEntity": [
     {"@type": "Question", "name": "Is GrainLab free?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Yes. GrainLab Free covers sieve analysis, the grain-size curve, D10, D30, D60, Cu, Cc and IS 1498 classification. GrainLab Pro adds hydrometer analysis, sediment statistics, IS 383 aggregate grading and filter screening."}},
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes. GrainLab is one complete workbook, free to download and use with no time limit. It covers sieve and hydrometer analysis, the grain-size curve, D10, D30, D60, Cu, Cc, sediment statistics, soil classification to IS 1498, USCS and AASHTO, and IS 383 aggregate grading."}},
     {"@type": "Question", "name": "Can I use ASTM sieves?",
      "acceptedAnswer": {"@type": "Answer", "text": "Yes. Enter the sieve opening in mm, for example No. 4 = 4.75, No. 10 = 2, No. 40 = 0.425 and No. 200 = 0.075. The sheet shows the ASTM E11 designation next to each size."}},
     {"@type": "Question", "name": "How is D10 calculated?",
      "acceptedAnswer": {"@type": "Answer", "text": "D10 is read from the grain-size curve by interpolating the logarithm of size linearly between the two sieves that bracket 10% passing. The sheet does not extrapolate beyond the measured sizes."}},
     {"@type": "Question", "name": "How do I cite GrainLab?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Cite as Khan, A. (2026). Reference: Khan, A. (2026), GrainLab: a grain-size distribution, statistics and soil classification package for the analysis of soils and unconsolidated sediments, version 1.0.3 [Computer software]. https://doi.org/10.5281/zenodo.24372027"}}
+     "acceptedAnswer": {"@type": "Answer", "text": "Cite as Khan, A. (2026). Reference: Khan, A. (2026), GrainLab: a grain-size distribution, statistics and soil classification package for the analysis of soils and unconsolidated sediments, version 3.0.0 [Computer software]. https://doi.org/10.5281/zenodo.24372027"}}
   ]
 }
 </script>
@@ -121,7 +121,7 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
     <a class="logo" href="#">Grain<span>Lab</span></a>
     <nav>
       <a href="#how">How it works</a>
-      <a href="#compare">Free vs Pro</a>
+      <a href="#features">Features</a>
       <a href="#standards">Standards</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -133,10 +133,10 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
   <div class="grid">
     <div>
       <h1>Sieve analysis in Excel, done right in two minutes</h1>
-      <p class="lead">Enter the mass retained on each sieve. GrainLab draws the grain-size curve, finds D10, D30 and D60, works out Cu and Cc, and classifies the soil to IS 1498. Every formula is traced to its standard.</p>
+      <p class="lead">Enter the mass retained on each sieve, and hydrometer readings if you have them. GrainLab draws the grain-size curve, finds D10, D30 and D60, works out Cu and Cc, and classifies the soil in IS 1498, USCS and AASHTO. Every formula is traced to its standard.</p>
       <div class="btns">
-        <a class="btn primary" href="https://twmglobal.myinstamojo.com/product/grainlab-free">Download GrainLab Free (.xlsx)</a>
-        <a class="btn ghost" href="#compare">See GrainLab Pro</a>
+        <a class="btn primary" href="https://doi.org/10.5281/zenodo.24372027">Download GrainLab (.xlsx)</a>
+        <a class="btn ghost" href="#features">See what it does</a>
       </div>
       <p class="small">Free · No macros · Excel 2016 or later, or LibreOffice Calc · Questions: support@geomantle.com</p>
     </div>
@@ -150,7 +150,7 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
     <div class="steps">
       <div class="step"><h3>Enter your sieve data</h3><p>Type the initial dry mass and the mass retained on each sieve, or paste % passing directly. IS and ASTM sieves both work.</p></div>
       <div class="step"><h3>Add Atterberg limits if needed</h3><p>When fines are above 5%, enter the liquid and plastic limits. The sheet places the soil on the plasticity chart against the A-line.</p></div>
-      <div class="step"><h3>Print the report</h3><p>One A4 page with the curve, fractions, D-values, Cu, Cc, the IS 1498 group symbol and name, and any warnings.</p></div>
+      <div class="step"><h3>Print the report</h3><p>One A4 page with the curve, fractions, D-values, Cu, Cc, the soil group in IS 1498, USCS and AASHTO, and any warnings.</p></div>
     </div>
   </div>
 </section>
@@ -169,31 +169,31 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
   </div>
 </section>
 
-<section id="compare">
+<section id="features">
   <div class="wrap">
-    <h2>GrainLab Free and GrainLab Pro</h2>
+    <h2>What GrainLab does</h2>
     <table>
-      <thead><tr><th>Feature</th><th class="c">Free</th><th class="c">Pro</th></tr></thead>
+      <thead><tr><th>Feature</th><th class="c">Included</th></tr></thead>
       <tbody>
-        <tr><td>Sieve analysis by masses or % passing (IS 2720 Part 4)</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
-        <tr><td>Grain-size distribution curve</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
-        <tr><td>D10, D30, D50, D60, Cu, Cc</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
-        <tr><td>Gravel, sand and fines fractions (IS 1498 Table 1)</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
-        <tr><td>IS 1498 soil classification with plasticity chart</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
-        <tr><td>ASTM E11 sieve designations</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
-        <tr><td>Written interpretation and IS 1498 engineering notes</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
-        <tr><td>One-page printable report</td><td class="c yes">✓</td><td class="c yes">✓</td></tr>
-        <tr><td>Hydrometer analysis (IS 2720 Part 4 cl. 5.2), silt and clay fractions</td><td class="c no">–</td><td class="c yes">✓</td></tr>
-        <tr><td>Folk &amp; Ward statistics and method of moments (phi, geometric, arithmetic)</td><td class="c no">–</td><td class="c yes">✓</td></tr>
-        <tr><td>Folk (1954) gravel–sand–mud textural groups</td><td class="c no">–</td><td class="c yes">✓</td></tr>
-        <tr><td>IS 383 fine aggregate zones, coarse and all-in grading, fineness modulus</td><td class="c no">–</td><td class="c yes">✓</td></tr>
-        <tr><td>Filter compatibility ratios and Hazen permeability screening</td><td class="c no">–</td><td class="c yes">✓</td></tr><tr><td>Soil classification to ASTM D2487 (USCS) and AASHTO M 145 with group index</td><td class="c no">–</td><td class="c yes">✓</td></tr>
+        <tr><td>Sieve analysis by masses or % passing (IS 2720 Part 4, ASTM D6913)</td><td class="c yes">✓</td></tr>
+        <tr><td>Hydrometer analysis combined with the sieve curve (IS 2720 Part 4 or ASTM D7928, 152H), silt and clay-size fractions</td><td class="c yes">✓</td></tr>
+        <tr><td>Grain-size distribution curve</td><td class="c yes">✓</td></tr>
+        <tr><td>D5 to D95, Cu, Cc</td><td class="c yes">✓</td></tr>
+        <tr><td>IS 1498 soil classification with plasticity chart</td><td class="c yes">✓</td></tr>
+        <tr><td>USCS classification to ASTM D2487, with group symbol and group name</td><td class="c yes">✓</td></tr>
+        <tr><td>AASHTO M 145 classification with group index</td><td class="c yes">✓</td></tr>
+        <tr><td>Folk &amp; Ward statistics and method of moments (phi, geometric, arithmetic)</td><td class="c yes">✓</td></tr>
+        <tr><td>Folk (1954) gravel–sand–mud textural groups</td><td class="c yes">✓</td></tr>
+        <tr><td>IS 383 fine aggregate zones, coarse and all-in grading, fineness modulus</td><td class="c yes">✓</td></tr>
+        <tr><td>Filter compatibility ratios and Hazen permeability screening</td><td class="c yes">✓</td></tr>
+        <tr><td>Written interpretation and IS 1498 engineering notes</td><td class="c yes">✓</td></tr>
+        <tr><td>One-page printable report</td><td class="c yes">✓</td></tr>
+        <tr><td>Export record for databases and batch work</td><td class="c yes">✓</td></tr>
+        <tr><td>ASTM E11 sieve designations</td><td class="c yes">✓</td></tr>
       </tbody>
     </table>
     <div class="btns" style="margin-top:20px">
-      <a class="btn primary" href="https://twmglobal.myinstamojo.com/product/grainlab-free">Download Free</a>
-      <a class="btn ghost" href="https://twmglobal.myinstamojo.com/product/grainlab-pro" id="pro-link">GrainLab Pro · India (₹)</a>
-      <a class="btn ghost" href="https://geomantle.com/grainlab">GrainLab Pro · International ($)</a>
+      <a class="btn primary" href="https://doi.org/10.5281/zenodo.24372027">Download from Zenodo</a>
     </div>
   </div>
 </section>
@@ -203,19 +203,21 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
     <div>
       <h2>Standards and methods</h2>
       <ul class="std">
-        <li>IS 2720 (Part 4):1985 grain size analysis</li>
+        <li>IS 2720 (Part 4):1985 grain size analysis, sieve and hydrometer</li>
+        <li>ASTM D6913 sieve analysis; ASTM D7928 hydrometer analysis</li>
         <li>IS 1498:1970 classification and identification of soils</li>
+        <li>ASTM D2487 Unified Soil Classification System; AASHTO M 145 / ASTM D3282</li>
         <li>IS 460 (Part 1):2020 test sieves; ASTM E11 sieve designations</li>
         <li>Casagrande (1948) coefficients of uniformity and curvature</li>
         <li>Archived on Zenodo: <a href="https://doi.org/10.5281/zenodo.24372027">doi:10.5281/zenodo.24372027</a></li>
-        <li>Pro: IS 383:2016, IS 2386 (Part 1):1963, Folk &amp; Ward (1957), Folk (1954), Blott &amp; Pye (2001, 2012)</li>
+        <li>IS 383:2016, IS 2386 (Part 1):1963, Folk &amp; Ward (1957), Folk (1954), Blott &amp; Pye (2001, 2012)</li>
       </ul>
     </div>
     <div>
       <h2>How to cite</h2>
       <div class="cite">
         <strong>In the text:</strong> Khan, A. (2026)<br><br>
-        <strong>Reference:</strong> Khan, A. (2026), GrainLab: a grain-size distribution, statistics and soil classification package for the analysis of soils and unconsolidated sediments, version 1.0.3 [Computer software]. https://doi.org/10.5281/zenodo.24372027
+        <strong>Reference:</strong> Khan, A. (2026), GrainLab: a grain-size distribution, statistics and soil classification package for the analysis of soils and unconsolidated sediments, version 3.0.0 [Computer software]. https://doi.org/10.5281/zenodo.24372027
       </div>
     </div>
   </div>
@@ -224,11 +226,11 @@ footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
 <section id="faq">
   <div class="wrap">
     <h2>Questions</h2>
-    <details><summary>Is GrainLab really free?</summary><p>Yes. GrainLab Free covers sieve analysis, the curve, D-values, Cu, Cc and IS 1498 classification, with no time limit. GrainLab Pro adds hydrometer analysis, sediment statistics, aggregate grading and filter screening.</p></details>
+    <details><summary>Is GrainLab really free?</summary><p>Yes. GrainLab is one complete workbook, free to download and use, with no time limit. It is released under the CC BY-ND 4.0 licence.</p></details>
     <details><summary>Can I use ASTM sieves?</summary><p>Yes. Enter the opening in mm: No. 4 = 4.75, No. 10 = 2, No. 40 = 0.425, No. 200 = 0.075. The sheet shows the ASTM designation next to each size.</p></details>
     <details><summary>How is D10 worked out?</summary><p>The logarithm of size is interpolated linearly between the two sieves either side of 10% passing. If 10% passing is finer than your smallest sieve, the sheet tells you instead of guessing.</p></details>
     <details><summary>Does it need macros or an internet connection?</summary><p>No. It is a plain .xlsx file with ordinary formulas. It works offline in Excel 2016 or later and in LibreOffice Calc.</p></details>
-    <details><summary>How is GrainLab different from GRADISTAT?</summary><p>GRADISTAT focuses on sediment statistics. GrainLab adds engineering use: IS sieves and ASTM sieves, IS 1498 soil classification, a printable test report and, in Pro, hydrometer analysis and IS 383 aggregate checks.</p></details>
+    <details><summary>How is GrainLab different from GRADISTAT?</summary><p>GRADISTAT focuses on sediment statistics. GrainLab adds engineering use: IS sieves and ASTM sieves, soil classification to IS 1498, USCS and AASHTO, hydrometer analysis, IS 383 aggregate checks and a printable test report.</p></details>
   </div>
 </section>
 </main>
